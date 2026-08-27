@@ -1,0 +1,11 @@
+Linux Commands : 
+1. pwd : Present Working Directory
+2. whoami : display the user name
+3. id : display user with ID
+4. ls : display file in current folder
+5. ls -l : display list of files in long listing format
+6. ls -la : display list of files in long listing format included hidden files
+7. cd ~ : Navigate to the home directory
+8. ls / : list the content of root directory
+9. mkdir <name> : create new directory
+10.
